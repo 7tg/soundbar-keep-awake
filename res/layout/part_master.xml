@@ -63,11 +63,11 @@
         android:layout_marginTop="12dp"
         android:padding="16dp"
         android:visibility="gone">
-        <TextView style="@style/RowTitle"
+        <TextView android:id="@+id/rate_title" style="@style/RowTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/rate_title" />
-        <TextView style="@style/RowHint"
+        <TextView android:id="@+id/rate_hint" style="@style/RowHint"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/rate_hint" />

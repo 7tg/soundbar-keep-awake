@@ -86,6 +86,12 @@ public class MainActivity extends Activity {
         findViewById(R.id.test).setOnClickListener(v -> playTest());
         findViewById(R.id.rate).setOnClickListener(v -> { openPlayListing(); hideRateCard(); });
         findViewById(R.id.rate_later).setOnClickListener(v -> hideRateCard());
+        if (!fromPlay()) {
+            // Sideloaded (GitHub) build: ask for support instead of a rating.
+            ((TextView) findViewById(R.id.rate_title)).setText(R.string.support_title);
+            ((TextView) findViewById(R.id.rate_hint)).setText(R.string.support_hint);
+            ((TextView) findViewById(R.id.rate)).setText(R.string.support);
+        }
 
         showValues();
         enable.requestFocus();
@@ -211,6 +217,18 @@ public class MainActivity extends Activity {
         try {
             long installed = getPackageManager().getPackageInfo(getPackageName(), 0).firstInstallTime;
             return System.currentTimeMillis() - installed >= RATE_AFTER_MS;
+        } catch (PackageManager.NameNotFoundException e) {
+            return false;
+        }
+    }
+
+    /** True when Google Play installed the app (the paid build); false for sideloaded APKs. */
+    private boolean fromPlay() {
+        try {
+            String installer = Build.VERSION.SDK_INT >= 30
+                    ? getPackageManager().getInstallSourceInfo(getPackageName()).getInstallingPackageName()
+                    : getPackageManager().getInstallerPackageName(getPackageName());
+            return "com.android.vending".equals(installer);
         } catch (PackageManager.NameNotFoundException e) {
             return false;
         }

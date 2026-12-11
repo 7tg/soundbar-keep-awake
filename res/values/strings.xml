@@ -55,5 +55,8 @@
     <string name="rate_hint">A quick rating on Google Play helps other people with sleepy soundbars find this fix.</string>
     <string name="rate">★  Rate on Google Play</string>
     <string name="rate_later">No thanks</string>
+    <string name="support_title">Is your soundbar staying awake?</string>
+    <string name="support_hint">This build is free and open source. If it helps you, buying it on Google Play supports development and gets you automatic updates.</string>
+    <string name="support">♥  Support on Google Play</string>
     <string name="about">The tone never plays over other audio and never takes audio focus, so it does not interrupt anything. The test tone is clearly audible.</string>
 </resources>

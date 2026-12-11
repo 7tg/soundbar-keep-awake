@@ -55,5 +55,8 @@
     <string name="rate_hint">Google Play\'de kısa bir puan, soundbar\'ı uyuyan diğer kişilerin bu çözümü bulmasına yardım eder.</string>
     <string name="rate">★  Google Play\'de puan ver</string>
     <string name="rate_later">Hayır, teşekkürler</string>
+    <string name="support_title">Soundbar\'ınız uyanık kalıyor mu?</string>
+    <string name="support_hint">Bu sürüm ücretsiz ve açık kaynak. İşinize yaradıysa Google Play\'den satın alarak geliştirmeyi destekleyebilir, otomatik güncelleme alabilirsiniz.</string>
+    <string name="support">♥  Google Play\'de destek ol</string>
     <string name="about">Ton, başka bir uygulama ses çalarken asla çalmaz ve ses odağını almaz; hiçbir şeyi kesintiye uğratmaz. Test tonu net duyulur.</string>
 </resources>
