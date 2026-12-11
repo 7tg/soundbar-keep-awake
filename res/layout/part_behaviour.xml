@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pause-on-screen-off, test tone and the footer note. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Section" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="@string/section_behaviour" />
+
+    <LinearLayout style="@style/Card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="6dp">
+        <Switch
+            android:id="@+id/pause_screen_off"
+            style="@style/RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:background="@drawable/focus_row"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/pause_screen_off"
+            android:focusable="true" />
+        <TextView style="@style/RowHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="8dp"
+            android:text="@string/pause_hint" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/test"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:minHeight="48dp"
+        android:background="@drawable/test_button"
+        android:stateListAnimator="@null"
+        android:textAllCaps="false"
+        android:textSize="@dimen/row_size"
+        android:textColor="@color/accent"
+        android:text="@string/test" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:textSize="12sp"
+        android:textColor="@color/dim"
+        android:text="@string/about" />
+</LinearLayout>

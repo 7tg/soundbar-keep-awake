@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Soundbar Keep Awake</string>
+    <string name="tagline">TV açıkken soundbar\'ınızın bekleme moduna geçmesini engeller.</string>
+    <string name="enable">Soundbar\'ı uyanık tut</string>
+    <string name="status_off">Kapalı · soundbar kendi bekleme zamanlayıcısına uyar</string>
+    <string name="status_starting">Başlatılıyor…</string>
+    <string name="status_running">● Çalışıyor · son ton %1$s · sonraki ~%2$s sonra</string>
+    <string name="status_running_none">● Çalışıyor · ilk ton birkaç saniye içinde</string>
+    <string name="status_paused">Ekran kapalıyken duraklatıldı</string>
+    <string name="just_now">az önce</string>
+    <string name="min_ago">%1$d dk önce</string>
+    <string name="min_short">%1$d dk</string>
+
+    <string name="section_soundbar">Soundbar\'ınız</string>
+    <string name="section_history">Son bir saat</string>
+    <string name="section_behaviour">Davranış</string>
+
+    <string name="preset_standard">Çoğu soundbar</string>
+    <string name="preset_standard_hint">10–15 dk sonra bekleme moduna geçer</string>
+    <string name="preset_stubborn">İnatçı</string>
+    <string name="preset_stubborn_hint">Çok sessiz sesi algılamaz</string>
+    <string name="preset_quick">Çabuk uyuyan</string>
+    <string name="preset_quick_hint">~5 dk sonra bekleme moduna geçer</string>
+    <string name="preset_custom">Özel</string>
+    <string name="preset_custom_sub">Seviyeyi ve aralığı kendiniz seçin</string>
+    <string name="preset_custom_hint">Ayarla ›</string>
+    <string name="preset_values">%1$d dB · %2$d dk\'da bir</string>
+
+    <string name="level">Ton seviyesi</string>
+    <string name="level_value">%1$d dB</string>
+    <string name="level_hint">Hâlâ kapanıyorsa 5 dB\'lik adımlarla artırın</string>
+    <string name="interval">Tekrar aralığı</string>
+    <string name="interval_hint">Bekleme süresinin altında tutun</string>
+
+    <string name="history_none">Henüz ton yok</string>
+    <plurals name="history_tones">
+        <item quantity="one">%d ton</item>
+        <item quantity="other">%d ton</item>
+    </plurals>
+    <string name="history_skipped"> · %d atlandı (başka ses)</string>
+    <string name="history_every">%d dk\'da bir</string>
+    <string name="axis_start">−60 dk</string>
+    <string name="axis_end">şimdi</string>
+
+    <string name="pause_screen_off">Ekran kapalıyken duraklat</string>
+    <string name="pause_hint">TV kutularında açık. Bluetooth hoparlörü uyanık tutan telefonlarda kapalı.</string>
+    <string name="test">▶  Test tonu çal</string>
+    <string name="decrease">Azalt</string>
+    <string name="increase">Artır</string>
+    <string name="notif_channel">Uyanık tutma hizmeti</string>
+    <string name="notif_text">Soundbar uyanık tutuluyor</string>
+    <string name="notif_action_off">Kapat</string>
+    <string name="rate_title">Soundbar\'ınız uyanık kalıyor mu?</string>
+    <string name="rate_hint">Google Play\'de kısa bir puan, soundbar\'ı uyuyan diğer kişilerin bu çözümü bulmasına yardım eder.</string>
+    <string name="rate">★  Google Play\'de puan ver</string>
+    <string name="rate_later">Hayır, teşekkürler</string>
+    <string name="about">Ton, başka bir uygulama ses çalarken asla çalmaz ve ses odağını almaz; hiçbir şeyi kesintiye uğratmaz. Test tonu net duyulur.</string>
+</resources>

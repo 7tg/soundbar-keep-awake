@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same diagonal navy gradient as the store icon, filling the whole icon shape. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="315" android:startColor="#1B3A5C" android:endColor="#0E1824" android:type="linear" />
+</shape>

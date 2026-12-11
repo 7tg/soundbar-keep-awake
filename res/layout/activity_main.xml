@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone / tablet: one scrolling column. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/side_pad"
+        android:paddingEnd="@dimen/side_pad"
+        android:paddingTop="18dp"
+        android:paddingBottom="22dp">
+        <include layout="@layout/part_master" />
+        <include layout="@layout/part_presets" />
+        <include layout="@layout/part_history" />
+        <include layout="@layout/part_behaviour" />
+    </LinearLayout>
+</ScrollView>

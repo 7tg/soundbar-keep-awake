@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1A26</color>
+    <color name="card">#1A2938</color>
+    <color name="card2">#213345</color>
+    <color name="line">#2A3D50</color>
+    <color name="sel">#15314B</color>
+    <color name="accent">#4FC3F7</color>
+    <color name="text">#F2F6FA</color>
+    <color name="muted">#9FB0C0</color>
+    <color name="dim">#6E8294</color>
+    <color name="ok">#5BD69A</color>
+    <color name="ic_background">#15314B</color>
+
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/bg</item>
+        <item name="android:colorPrimaryDark">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:colorControlActivated">@color/accent</item>
+        <item name="android:colorControlHighlight">#334FC3F7</item>
+        <item name="android:colorButtonNormal">@color/card</item>
+    </style>
+
+    <style name="Label">
+        <item name="android:textSize">@dimen/label_size</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+    <!-- Small uppercase heading above a card. -->
+    <style name="Section">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/dim</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+    </style>
+    <style name="Card">
+        <item name="android:background">@drawable/card</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+    <style name="RowTitle">
+        <item name="android:textSize">@dimen/row_size</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+    <style name="RowHint">
+        <item name="android:textSize">@dimen/hint_size</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:layout_marginTop">3dp</item>
+    </style>
+    <style name="Step">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:background">@drawable/step</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="StepValue">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">@dimen/row_size</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+    <style name="Preset">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:minHeight">@dimen/preset_height</item>
+        <item name="android:background">@drawable/preset</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="PresetTitle">
+        <item name="android:textSize">@dimen/row_size</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="PresetHint">
+        <item name="android:textSize">@dimen/hint_size</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:layout_marginTop">5dp</item>
+    </style>
+    <style name="PresetValues">
+        <item name="android:textSize">@dimen/hint_size</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+</resources>
